@@ -5,7 +5,5 @@ public class Cuenta {
         return saldo;
     }
 
-    public void setSaldo(double nuevoSaldo) {
-        this.saldo = nuevoSaldo;
-    }
+
 }
