@@ -5,7 +5,5 @@ public class Consultar {
         this.cuenta = cuenta;
     }
 
-    public void consultar() {
-        System.out.println("Saldo:" + cuenta.getSaldo());
-    }
+
 }
